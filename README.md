@@ -7,6 +7,11 @@ Things you may want to cover:
 
 * Ruby version
 
+    Rails version: 8.1.2
+    Rack version: 3.2.4
+    Ruby version: ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x64-mingw-ucrt]
+
+
 * System dependencies
 
 * Configuration
@@ -21,4 +26,7 @@ Things you may want to cover:
 
 * Deployment instructions
 
-* ...
+* How to run a server
+```
+rails s
+```
